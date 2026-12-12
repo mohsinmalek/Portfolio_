@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohsin Malek — AI/ML Developer and Python Programmer Portfolio">
+  <meta name="theme-color" content="#080b14">
+  <title>Mohsin Malek | AI/ML Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080b14;--panel:#101625;--panel2:#131d30;--text:#f3f6ff;--muted:#9aa7bd;--purple:#9b70ff;--blue:#6c8cff;--line:rgba(255,255,255,.1);--max:1160px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:Manrope, sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 15% 8%,rgba(155,112,255,.18),transparent 34%),radial-gradient(ellipse at 85% 25%,rgba(108,140,255,.16),transparent 32%),linear-gradient(140deg,#080b14,#0b1120 55%,#090d17)}
+    body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.15;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+    a{color:inherit;text-decoration:none}.container{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .topbar{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(8,11,20,.76);backdrop-filter:blur(18px);border-bottom:1px solid transparent;transition:.3s}
+    .topbar.scrolled{border-color:var(--line);box-shadow:0 10px 35px #0004}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-size:1.2rem;font-weight:800;letter-spacing:.12em}.logo b{color:var(--purple)}
+    .navlinks{display:flex;align-items:center;gap:30px;list-style:none}.navlinks a{font-size:.85rem;color:#b8c2d4;transition:.2s}.navlinks a:hover,.navlinks a.active{color:var(--purple)}
+    .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:9px;font-weight:800;font-size:.85rem;transition:transform .25s,box-shadow .25s,background .25s}
+    .nav-cta,.button.primary{background:linear-gradient(110deg,#b49aff,#6c8cff);color:#17120b;box-shadow:0 8px 25px #8064ff25}
+    .button.secondary{border:1px solid var(--line);background:#ffffff08;color:var(--text)}
+    .button:hover,.nav-cta:hover{transform:translateY(-3px);box-shadow:0 12px 30px #0005}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 11px;font-size:1.2rem}
+    .hero{min-height:760px;padding:150px 0 100px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:70px}
+    .eyebrow{font:500 .72rem "DM Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--blue);display:flex;align-items:center;gap:12px}
+    .eyebrow:before{content:"";width:32px;height:1px;background:var(--blue)}
+    h1{font-size:clamp(3rem,6vw,5.7rem);line-height:1.04;letter-spacing:-.065em;margin:23px 0}
+    .gradient{background:linear-gradient(100deg,#d8ccff 5%,var(--purple) 48%,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero h2{font-size:clamp(1.1rem,2vw,1.45rem);font-weight:600;color:#c5cede;margin-bottom:17px}
+    .lead{max-width:610px;color:var(--muted);font-size:1rem}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin:30px 0}
+    .chips{display:flex;gap:9px;flex-wrap:wrap}.chips span{border:1px solid var(--line);background:#ffffff06;color:#c7d1e2;border-radius:100px;padding:7px 12px;font-size:.75rem}
+    .hero-art{position:relative;display:grid;place-items:center;min-height:420px}
+    .orbit{position:absolute;width:370px;height:370px;border:1px solid #6c8cff35;border-radius:50%;animation:spin 24s linear infinite}
+    .orbit:before,.orbit:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:var(--blue);box-shadow:0 0 20px var(--blue)}
+    .orbit:before{top:45px;left:42px}.orbit:after{right:20px;bottom:100px;background:var(--purple);box-shadow:0 0 20px var(--purple)}
+    .orbit.two{width:290px;height:290px;border-color:#e7bd7030;animation:spin 18s linear infinite reverse}
+    .monogram{width:220px;height:260px;border:1px solid #ffffff24;border-radius:26px;background:linear-gradient(145deg,#18263a,#0e1422 70%);box-shadow:0 30px 100px #0009,inset 0 1px #ffffff20;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;z-index:2;transform:rotate(-5deg)}
+    .monogram strong{font-size:5.4rem;line-height:1;letter-spacing:-.1em;background:linear-gradient(135deg,#fff1d4,var(--purple),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .monogram span{font: .65rem "DM Mono",monospace;letter-spacing:.22em;color:#aab8cb;margin-top:18px}
+    .float-label{position:absolute;z-index:3;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#111b2be8;backdrop-filter:blur(12px);font-size:.75rem;color:#dce5f4;box-shadow:0 15px 35px #0005}
+    .float-label.one{top:55px;right:0}.float-label.two{bottom:55px;left:0}
+    section{padding:100px 0}.section-head{margin-bottom:42px}.section-kicker{font:500 .7rem "DM Mono",monospace;color:var(--blue);letter-spacing:.2em;text-transform:uppercase}
+    .section-title{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.05em;line-height:1.15;margin-top:10px}.section-title span{color:var(--purple)}
+    .section-desc{color:var(--muted);margin-top:12px;max-width:620px}
+    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}
+    .about-statement{font-size:1.8rem;line-height:1.3;font-weight:800;letter-spacing:-.04em}
+    .about-copy p{color:var(--muted);margin-bottom:16px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+    .stat{padding:18px;border:1px solid var(--line);background:#ffffff06;border-radius:13px}.stat strong{display:block;font-size:1.65rem;color:var(--purple)}.stat span{font-size:.72rem;color:var(--muted)}
+    .skills-section{background:linear-gradient(180deg,#0d1422a8,#101a2a9c);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .skill{padding:23px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#ffffff09,#ffffff03);transition:.25s}
+    .skill:hover{transform:translateY(-5px);border-color:#6c8cff66;background:#142236}
+    .skill .icon{font-size:1.5rem}.skill h3{font-size:.98rem;margin:12px 0 4px}.skill p{font-size:.78rem;color:var(--muted)}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .project{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:260px;padding:27px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#131e30,#0d1421);transition:transform .3s,border-color .3s,box-shadow .3s}
+    .project:before{content:"";position:absolute;width:190px;height:190px;border-radius:50%;right:-95px;top:-100px;background:radial-gradient(circle,#6c8cff1c,transparent 70%);transition:.3s}
+    .project:hover{transform:translateY(-7px);border-color:#9b70ff77;box-shadow:0 22px 50px #0005}.project:hover:before{transform:scale(1.5)}
+    .project-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+    .number{font:500 .75rem "DM Mono",monospace;color:var(--purple);letter-spacing:.1em}
+    .project-mark{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:#6c8cff14;color:var(--blue);font-size:1.1rem}
+    .project h3{font-size:1.2rem;letter-spacing:-.025em;margin-bottom:9px}.project p{color:var(--muted);font-size:.86rem;max-width:470px}
+    .tech{margin-top:18px;color:#a9b9ce;font: .68rem "DM Mono",monospace}
+    .project-link{margin-top:auto;padding-top:22px;color:var(--purple);font-weight:800;font-size:.82rem;display:flex;align-items:center;gap:8px}
+    .project-link span{transition:transform .2s}.project:hover .project-link span{transform:translateX(5px)}
+    .featured{border-color:#9b70ff65;background:linear-gradient(130deg,#201a35,#111b2b 65%)}
+    .experience{padding:28px;border:1px solid var(--line);border-radius:16px;background:#ffffff06;display:grid;grid-template-columns:1fr auto;gap:12px}
+    .experience h3{font-size:1.15rem}.experience h4{color:var(--purple);font-size:.9rem;margin-top:3px}.experience time{font: .72rem "DM Mono",monospace;color:var(--muted)}
+    .experience p,.experience ul{grid-column:1/-1;color:var(--muted);font-size:.88rem}.experience ul{padding-left:20px;columns:2}.experience li{margin:5px 0}
+    .education{display:flex;align-items:center;gap:20px;padding:25px;border:1px solid var(--line);border-radius:15px;background:#ffffff06}.education-icon{font-size:2rem}.education h3{font-size:1rem}.education h4{font-size:.82rem;color:var(--muted);font-weight:500}.education p{font-size:.75rem;color:var(--purple);margin-top:5px}
+    .contact-box{padding:55px 30px;text-align:center;border:1px solid #9b70ff45;border-radius:20px;background:radial-gradient(ellipse at 50% 0%,#6c8cff18,transparent 65%),#111827}
+    .contact-box p{color:var(--muted);max-width:560px;margin:14px auto 25px}.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+    footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.75rem}
+    .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+    .progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--purple),var(--blue));z-index:100}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:20px;padding-top:130px;text-align:center}.hero .eyebrow,.actions,.chips{justify-content:center}.lead{margin:auto}.hero-art{min-height:360px}.orbit{width:320px;height:320px}.orbit.two{width:250px;height:250px}.about-grid{grid-template-columns:1fr;gap:22px}.skill-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){.container{width:min(100% - 30px,var(--max))}.nav{height:66px}.menu{display:block}.navlinks{display:none;position:absolute;top:66px;left:0;right:0;padding:20px 25px 25px;background:#0c1220;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:17px}.navlinks.open{display:flex}.nav-cta{display:none}.hero{min-height:auto;padding:125px 0 65px}h1{font-size:3.15rem}.hero-art{min-height:310px}.monogram{width:175px;height:210px}.monogram strong{font-size:4.5rem}.orbit{width:270px;height:270px}.orbit.two{width:215px;height:215px}.float-label.one{right:0;top:25px}.float-label.two{left:0;bottom:30px}section{padding:72px 0}.project-grid{grid-template-columns:1fr}.skill-grid{gap:10px}.skill{padding:17px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:1.35rem}.experience{grid-template-columns:1fr}.experience time{grid-column:1}.experience ul{columns:1}.contact-box{padding:38px 18px}.footer-inner{justify-content:center;text-align:center}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="topbar" id="topbar">
+    <nav class="nav container">
+      <a class="logo" href="#home">MOHSIN<b>.</b></a>
+      <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="navlinks" id="navlinks">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#journey">Journey</a></li>
+      </ul>
+      <a class="nav-cta" href="#contact">Let's Connect ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow">WELCOME TO MY DIGITAL SPACE</p>
+        <h1>Turning ideas<br>into <span class="gradient">intelligent</span><br>solutions.</h1>
+        <h2>I'm Mohsin Malek — AI/ML Enthusiast & Python Developer.</h2>
+        <p class="lead">I explore Artificial Intelligence, Machine Learning and software development to build practical solutions that solve real-world problems.</p>
+        <div class="actions"><a class="button primary" href="#projects">Explore My Work ↗</a><a class="button secondary" href="mailto:mohsinmlk07@gmail.com">Contact Me</a></div>
+        <div class="chips"><span>Python</span><span>Artificial Intelligence</span><span>Machine Learning</span></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Mohsin Malek monogram">
+        <div class="orbit"></div><div class="orbit two"></div>
+        <div class="monogram"><strong>MM</strong><span>AI · PYTHON · INNOVATION</span></div>
+        <div class="float-label one">✦ Building with AI</div><div class="float-label two">● Always learning</div>
+      </div>
+    </section>
+
+    <section id="about" class="container">
+      <div class="section-head reveal"><p class="section-kicker">A LITTLE ABOUT ME</p><h2 class="section-title">Curious mind. <span>Builder's mindset.</span></h2></div>
+      <div class="about-grid">
+        <h3 class="about-statement reveal">Building my future with technology, one project at a time.</h3>
+        <div class="about-copy reveal">
+          <p>I'm Mohammad Mohsin Mohmmad Yasin Malek, a BCA student interested in Artificial Intelligence, Machine Learning and software development.</p>
+          <p>I enjoy learning new technologies and developing practical projects using Python, AI tools and modern development frameworks.</p>
+          <p>My goal is to become an AI Engineer and build intelligent systems that create meaningful real-world impact.</p>
+          <div class="stats"><div class="stat"><strong>07</strong><span>Live projects</span></div><div class="stat"><strong>AI/ML</strong><span>Core interest</span></div><div class="stat"><strong>∞</strong><span>Curiosity to learn</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <div class="section-head reveal"><p class="section-kicker">MY TOOLKIT</p><h2 class="section-title">Technical <span>Skills</span></h2><p class="section-desc">Technologies and concepts I have explored through learning and hands-on projects.</p></div>
+        <div class="skill-grid">
+          <article class="skill reveal"><div class="icon">🐍</div><h3>Python</h3><p>Programming and automation</p></article>
+          <article class="skill reveal"><div class="icon">🤖</div><h3>Artificial Intelligence</h3><p>AI applications and assistants</p></article>
+          <article class="skill reveal"><div class="icon">📊</div><h3>Machine Learning</h3><p>Scikit-learn and predictive models</p></article>
+          <article class="skill reveal"><div class="icon">🔢</div><h3>NumPy & Pandas</h3><p>Data processing and analysis</p></article>
+          <article class="skill reveal"><div class="icon">👁️</div><h3>OpenCV</h3><p>Computer vision and face detection</p></article>
+          <article class="skill reveal"><div class="icon">🌐</div><h3>Streamlit</h3><p>Interactive AI applications</p></article>
+          <article class="skill reveal"><div class="icon">🎨</div><h3>HTML & CSS</h3><p>Web design and development</p></article>
+          <article class="skill reveal"><div class="icon">🧠</div><h3>Prompt Engineering</h3><p>AI prompting and LLM applications</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container">
+      <div class="section-head reveal"><p class="section-kicker">SELECTED WORK · 2026</p><h2 class="section-title">Projects I've <span>Built</span></h2><p class="section-desc">Explore my AI, Machine Learning and software projects. Select any project to open its live application.</p></div>
+      <div class="project-grid">
+        <a class="project reveal" href="https://ai-spam-message-detector-zbdgvr2h3hme39kjvtsqsw.streamlit.app/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">PROJECT / 01</span><span class="project-mark">✉</span></div><h3>AI Spam Message Detector</h3><p>Machine learning application that identifies spam and legitimate SMS messages.</p><div class="tech">PYTHON · SCIKIT-LEARN · STREAMLIT</div><div class="project-link">View Live Project <span>↗</span></div></a>
+        <a class="project reveal" href="https://ai-resume-builder-8akaoyeja7x94sitav4kzt.streamlit.app/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">PROJECT / 02</span><span class="project-mark">▤</span></div><h3>AI Resume Builder</h3><p>AI-powered application for generating professional resumes.</p><div class="tech">PYTHON · STREAMLIT · GEMINI API</div><div class="project-link">View Live Project <span>↗</span></div></a>
+        <a class="project reveal" href="https://ai-automation-system-xckwkgahko9pzszzbsrpk2.streamlit.app/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">PROJECT / 03</span><span class="project-mark">⚙</span></div><h3>AI Automation System</h3><p>Intelligent system for handling business messages and automating customer queries.</p><div class="tech">PYTHON · GEMINI API · CSV</div><div class="project-link">View Live Project <span>↗</span></div></a>
+        <a class="project reveal" href="https://ai-business-assistant1-4qwfxjahpke57fxj4wrcbj.streamlit.app/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">PROJECT / 04</span><span class="project-mark">▥</span></div><h3>AI Business Assistant</h3><p>AI-powered assistant designed to support business management activities.</p><div class="tech">PYTHON · STREAMLIT · GEMINI API</div><div class="project-link">View Live Project <span>↗</span></div></a>
+        <a class="project reveal" href="https://face-detection-system-8qpuughxid8qwgunuhgz2t.streamlit.app/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">PROJECT / 05</span><span class="project-mark">◎</span></div><h3>Face Detection System</h3><p>Computer vision application that detects faces using OpenCV.</p><div class="tech">PYTHON · OPENCV · STREAMLIT</div><div class="project-link">View Live Project <span>↗</span></div></a>
+        <a class="project reveal" href="https://ai-website-e2fmbbe4fd4ylkqrxbymah.streamlit.app/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">PROJECT / 06</span><span class="project-mark">⌘</span></div><h3>AI Website</h3><p>Interactive AI-powered website with integrated AI capabilities.</p><div class="tech">PYTHON · STREAMLIT · GEMINI API</div><div class="project-link">View Live Project <span>↗</span></div></a>
+        <a class="project featured reveal" href="https://aris-ai-assistant-9vfq6n4qh9p6pajgap5d6y.streamlit.app/" target="_blank" rel="noopener noreferrer"><div class="project-top"><span class="number">FEATURED PROJECT / 07</span><span class="project-mark">✧</span></div><h3>ARIS — Artificial Responsive Intelligent System</h3><p>My major AI assistant project featuring conversational intelligence.</p><div class="tech">PYTHON · LLM INTEGRATION · STREAMLIT</div><div class="project-link">Explore ARIS <span>↗</span></div></a>
+      </div>
+    </section>
+
+    <section class="skills-section" id="journey">
+      <div class="container">
+        <div class="section-head reveal"><p class="section-kicker">MY PROFESSIONAL JOURNEY</p><h2 class="section-title">Learning by <span>Building</span></h2></div>
+        <article class="experience reveal">
+          <div><h3>AI/ML Intern</h3><h4>TechnoGuide Pvt Ltd</h4></div><time>November – December 2026</time>
+          <p>Completed practical training in Artificial Intelligence, Machine Learning, Python programming and modern AI tools.</p>
+          <ul><li>Learned Python programming and data structures.</li><li>Performed data analysis using NumPy and Pandas.</li><li>Explored Machine Learning concepts and models.</li><li>Developed practical AI-powered applications.</li><li>Worked with APIs, prompt engineering and AI tools.</li><li>Explored computer vision and generative AI.</li></ul>
+        </article>
+        <div class="section-head reveal" style="margin:55px 0 20px"><p class="section-kicker">ACADEMIC BACKGROUND</p><h2 class="section-title">My <span>Education</span></h2></div>
+        <article class="education reveal"><div class="education-icon">🎓</div><div><h3>Bachelor of Computer Applications (BCA)</h3><h4>Anand Mercantile College of Science, Management and Computer Technology</h4><p>Semester 5 · Undergraduate</p></div></article>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <div class="contact-box reveal"><p class="section-kicker">HAVE AN IDEA?</p><h2 class="section-title">Let's build something <span>meaningful.</span></h2><p>Interested in AI projects, technology or collaboration? I'd be happy to connect.</p><div class="contact-links"><a class="button primary" href="mailto:mohsinmlk07@gmail.com">Send Me an Email ↗</a><a class="button secondary" href="https://github.com/mohsinmalek/" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="button secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Mohsin Malek. All rights reserved.</span><span>Designed with curiosity & code.</span></div></footer>
+
+  <script>
+    const topbar=document.getElementById('topbar');
+    const progress=document.getElementById('progress');
+    const menu=document.getElementById('menu');
+    const navlinks=document.getElementById('navlinks');
+    window.addEventListener('scroll',()=>{
+      topbar.classList.toggle('scrolled',window.scrollY>20);
+      const max=document.documentElement.scrollHeight-window.innerHeight;
+      progress.style.width=(max>0?(window.scrollY/max)*100:0)+'%';
+    });
+    menu.addEventListener('click',()=>{
+      const open=navlinks.classList.toggle('open');
+      menu.setAttribute('aria-expanded',String(open));
+      menu.textContent=open?'✕':'☰';
+    });
+    navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+      navlinks.classList.remove('open');menu.textContent='☰';menu.setAttribute('aria-expanded','false');
+    }));
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}});
+    },{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
